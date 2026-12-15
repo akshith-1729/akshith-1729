@@ -21,6 +21,27 @@ Building practical applications at the intersection of software engineering and 
 - 🤝 Open to collaborating on interesting software and AI projects.
 - 📫 Reach me at **[nellutlaakshith@gmail.com](mailto:nellutlaakshith@gmail.com)**.
 
+## 📄 Resume
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center">
+
+### Nellutla Akshith
+**Software Development · Full-Stack · AI/LLMs**
+
+A concise overview of my education, technical skills, projects, and certifications.
+
+<a href="./resume.pdf"><strong>📥 View / Download Resume (PDF)</strong></a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
 ## 🧰 Tech Stack
 
 **Languages**
